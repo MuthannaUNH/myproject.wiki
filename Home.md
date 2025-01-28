@@ -17,7 +17,7 @@ Rutgers, The State University of New Jersey, USA- Piscataway, NJ					 GPA: 3.60/
 University of Denver, USA- Denver, CO 	
 							
 - BSc in Mechanical Engineering – Automotive Engineering		 		         	Jun 2004 - Jul 2008
-University of Technology- Iraq   		                (Ranked 2^th   out of 33 students)       GPA: 76.5/100
+University of Technology- Iraq   		                (Ranked 2^th   out of 330 students)       GPA: 76.5/100
 • BSc Dissertation: Studying Different Kinds of Materials which using in Coating and Remanufacturing Parts of the Cars.
 
 ## Interests
